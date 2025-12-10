@@ -1,0 +1,45 @@
+<table class="table responsive">
+    <thead>
+        <tr>
+            <th>Subject Name</th>
+            <th>Lesson Title</th>
+            <th>Lesson Page</th>
+            <th>Start Date</th>
+            <th>Created Date</th>
+            <th>Lesson Image</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                                    Math
+                            </td>
+            <td>First Lesson</td>
+            <td>1</td>
+            
+            <td>Jul 25, 2021 12:00am</td>
+            <td>Jul 26, 2021 06:28pm</td>
+            <td>
+                <a href="http://127.0.0.1:8000/LessonImages/1627282708.jpg">
+                    <img src="http://127.0.0.1:8000/LessonImages/thumbnils/1627282708.jpg" alt="1627282708.jpg">
+                </a>
+            </td>
+
+            
+        </tr>
+        <tr>
+            <th col-span="5">Lesson Text: </th>
+        </tr>
+        <tr>
+            <td col-span="5">This is first lesson of math subject.</td>
+        </tr>
+        <tr>
+            <th>Created By: </th>
+        </tr>
+        <tr>
+            <td>
+                                    Mohammad Khalid
+                            </td>
+        </tr>
+    </tbody>
+</table>

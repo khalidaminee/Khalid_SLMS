@@ -1,0 +1,42 @@
+<!-- Create District Model -->
+<div class="modal animated bounceInUp small-modal" id="createDistrict" tabindex="-1"  role="dialog" aria-labelledby="mySmallModalLabel" aria-hidden="true">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-header bg-success">
+				<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+					<span aria-hidden="true" class="text-danger">×</span>
+				</button>
+				<h4 class="modal-title" id="mySmallModalLabel">Create District</h4>
+			</div>
+            <form action="{{\LaravelLocalization::localizeURL('district/store')}}" method="POST">
+            @csrf
+			<div class="modal-body" style="padding:10px;">
+              
+                <div class="row">
+					<div class="col-md-12">
+						<label for="province">Province Name: <span class="text-danger">*</span></label>
+						<select name="province" id="province" class="form-control">
+							<option value="">Select Province</option>
+							@foreach($provinces as $province)
+								<option value="{{$province->id}}">{{$province->name}}</option>
+							@endforeach
+						</select>
+					</div>
+				</div>
+				<div class="row">
+                    <div class="col-md-12">
+                        <label for="name">District name: <span class="text-danger">*</span></label>
+                        <input type="text" name="name" id="name" class="form-control">
+                    </div>
+                </div>
+               
+                
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-danger" data-dismiss="modal"><i class="fa fa-close"></i> Close</button>
+                <button type="submit" class="btn btn-success"><i class="fa fa-save"></i> Save</button>
+		    </div>
+         </form>
+	    </div>
+    </div>
+</div>
